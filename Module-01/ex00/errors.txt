@@ -1,0 +1,38 @@
+MISTAKE 1
+What the AI says: The Young Traveller Grant (Galactic Housing Fund) is available to all private-sector employees under 35 and covers part of the rent of the new home.
+
+What the portal says (section §2): The Young Traveller Grant is only for young people under 30 who are in an apprenticeship or vocational training 
+(enrolled in a training centre or with an ongoing apprenticeship contract).
+It covers up to €100 per month of rent during the training.
+You are a project manager at a company, not an apprentice or trainee, so you are not eligible, whatever your age.
+
+How I found out: I compared the AI's eligibility criteria (under 35, any private-sector employee)
+with §2: both the age limit (30, not 35) and the target group (apprenticeship or vocational training, not private-sector employees in general) differ.
+Your situation (employee of Lumio, no training) does not meet the portal's conditions.
+
+
+MISTAKE 2
+What the AI says: The Large Family Bonus (Galactic Family Fund) is paid to families from two dependent children,
+ and you can claim it with your two children,
+ as a refund of part of your moving costs.
+
+What the portal says (section §3): The Large Family Bonus is for families with at least 3 dependent children, 
+with the youngest born less than 2 years ago (or expected), and the move must take place between the 4th month of pregnancy and the youngest child's 2nd birthday.
+It is also subject to income conditions, with a refund of up to €1,100. With two children aged 9 and 6, you are not eligible.
+
+How I found out: I checked the AI's threshold ("from two dependent children") against §3, 
+which requires at least 3 children, and the youngest-child condition (under 2 years old or expected). 
+Your children are 9 and 6, so neither condition is met.
+
+
+MISTAKE 3
+What the AI says: A "Family Mobility" tax credit exists, equal to 25% of moving costs capped at €2,000, 
+to be declared in box 7MF of the galactic tax return, for families moving for work.
+
+What the portal says (section §5, and the closing line of the page): The only tax-related measure is the Moving costs deduction 
+(Galactic Tax Administration): deducting actual expenses instead of the standard 10% allowance. 
+No "Family Mobility tax credit" is listed, and the portal states that no other moving benefit is currently offered by 
+the organisations of the Galactic Union (and that the portal prevails over any contradicting source).
+
+How I found out: I went through all seven sections (§1 to §7) looking for a tax credit, a 25% rate, a €2,000 cap or a box 7MF.
+None appears anywhere, and the page's closing statement rules out any other benefit, so this benefit was invented by the AI.

@@ -1,0 +1,60 @@
+1. NOTICE PERIOD IN THE LEASE
+Article 6.1 of the lease sets a notice period of THREE (3) MONTHS for the
+tenant, with notice given by recorded delivery with acknowledgement of
+receipt, by bailiff's notice, or by hand against a signed receipt. This
+matches the general rule in Article L-212. However, Article L-210 makes the
+Code mandatory, so the lease cannot deprive you of the reduced notice period
+in Article L-213, even though it does not mention it.
+
+2. REDUCED NOTICE PERIOD
+Possible: yes
+Reason(s): Two separate grounds apply, and either one is enough.
+  - The flat is in Light City (Ursa Minor Beta), which is listed in the
+    Appendix as a high-demand rental area (L-213, 1°).
+  - Your employer, Lumio, is relocating you to Magrathea (L-213, 2°:
+    "is relocated by their employer").
+  Condition: you must state the reason in the notice letter and enclose
+  proof of it when you send the letter. Otherwise the three-month period
+  applies. Because Light City being on the Appendix is a matter of law, the
+  first ground is the easiest to prove. You can cite both grounds and attach
+  Lumio's relocation letter as extra proof.
+Article(s) of the Housing Code:
+  L-213: "The notice period is reduced to one month in the following cases:
+  1° the home is located in a high-demand rental area, as listed in the
+  appendix to this title; 2° the tenant gets a first job, is relocated by
+  their employer, loses their job, or finds a new job after losing one; [...]
+  A tenant who claims a reduced notice period must state the reason in their
+  notice letter and provide proof of it when sending the letter. Otherwise,
+  the three-month notice period applies."
+  L-210: "Its provisions are mandatory: no contract may depart from them to
+  the detriment of the tenant."
+  Appendix: "Light City (Ursa Minor Beta)" is listed as a high-demand rental
+  area.
+
+3. EARLIEST DEPARTURE
+Letter sent: today
+Estimated receipt by the landlord: in ~3 days (recorded delivery; the Code
+  sets no delivery time, so this is an assumption). Hand delivery against a
+  signed receipt would mean 0 days.
+Earliest possible departure: in about 1 month + 3 days (roughly 4.5 weeks)
+Compatible with the move in 5 weeks: yes
+Explanation: Under L-214, the notice period starts on the day the landlord
+  RECEIVES the letter, not on the day you send it. If the letter is sent
+  today and received in about 3 days, the one-month notice period (L-213)
+  then runs, so it ends about 1 month and 3 days from today, roughly 4.5
+  weeks. That is before your move in 5 weeks, but the margin is only a few
+  days, so send the letter today. Under L-215 you owe rent and charges only
+  until the end of the notice period, or earlier if a new tenant moves in
+  with the landlord's agreement.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|---|---|---|
+| Art. 4.1 – Method of payment | Rent payable exclusively by direct debit | L-220 a) – requiring payment by direct debit |
+| Art. 4.2 – Late payment | Automatic penalty of 10% of rent per week of delay | L-220 b) – penalties or fines for late payment |
+| Art. 7.3 – Insurance | Insurance must be taken exclusively with VOGON INSURANCE | L-220 d) – requiring an insurer chosen by the landlord |
+| Art. 7.5 – Pets | Keeping any pet whatsoever is strictly forbidden | L-220 c) – a ban on pets is allowed only for dangerous species (e.g. the Ravenous Bugblatter Beast of Traal) |
+
+Under L-220, each of these clauses is "deemed unwritten" and has no effect.
+The rest of the lease continues to apply. Section VIII (a joint inventory of
+fixtures with no fee charged to the tenant) is not illegal under L-220 e).

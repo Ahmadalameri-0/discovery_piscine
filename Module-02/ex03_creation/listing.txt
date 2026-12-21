@@ -1,0 +1,14 @@
+ITEM 1: The Galactic Comfort Couch
+Description:
+A comfortable, two-seater sofa, perfect for relaxing after a long day of interstellar travel. Upholstery is in good condition, with a small faded patch on the left armrest and a few minor scratches on the wooden legs. Clean and structurally sound. Ready for its next adventure!
+Price: €180
+
+ITEM 2: The Never-Ending Coffee Machine
+Description:
+A reliable coffee machine that has served many mornings in Light City. Makes excellent coffee and heats up quickly. Has a few cosmetic scratches on the side and occasionally needs an extra rinse, but works perfectly. Ideal for anyone who needs caffeine before facing the universe.
+Price: €35
+
+ITEM 3: The Infinite Storage Bookshelf
+Description:
+A sturdy, five-shelf wooden bookshelf with plenty of room for books, decorations, and miscellaneous household treasures. Shows some minor edge wear and a small scratch on the second shelf. All shelves are secure and functional. A great addition to any home in the galaxy!
+Price: €65

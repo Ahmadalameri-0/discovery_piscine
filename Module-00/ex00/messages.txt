@@ -1,0 +1,72 @@
+MESSAGE 1
+Tool used: ChatGPT
+
+Original prompt: write me an email for my boss
+
+Result: ChatGPT could not write the email and instead
+asked for its purpose, suggesting generic examples like requesting
+a day off or asking for meeting.
+
+Improved prompt: I am a project manager at Lumio, a 40 person lighting
+company in Light City on Ursa Minor Beta. We are moving out headquarters
+to Magrathea in 5 weeks, and I am relocating with my partner and two
+children (aged 9 and 6). Write a concise, professional email to my
+manager, Marek, asking for the exact moving manager, Marek, asking
+for the exact moving data and time, what employees need to prepare,
+ and what relocation expenses are covered.
+
+Result: A professional and polite email requesting clarification
+about the relocation date, employee responsibilities, and 
+company-covered relocation expenses for the employee and their family.
+
+What the made difference: Adding my role, relocation context,
+ and specific questions allowed the AI to draft a tailored,
+ ready-to-send email instead of asking for clarification.
+
+
+MESSAGE 2
+Tool used: ChatGPT
+
+Original prompt: dinner idea
+
+Result: ChatGPT suggested 5 generic dinner ideas 
+(Chicken Alfredo, Homemade Burgers, Chicken Fried Rice, Chicken Wraps, and Chicken Shawarma)
+and asked follow-up questions to narrow down preferences like 
+prep time or budget.
+
+Improved prompt: I am packing up my flat in Light City with my
+partner and out two children (aged 9 and 6) ahead of our move to
+Magrathea. Suggest a quick, kid-friendly dinner idea for 4 people
+that takes under 20 minutes to prepare and uses minimal dishes
+since our kitchen is half-packed in moving boxes.
+
+Result: A quick, easy, and kid-friendly chicken quesadilla recipe
+for a family of four, ready in 15-17 minutes with minimal cooking
+and cleanup, making it ideal for moving day.
+
+What the made difference: Specifying the family size, children's ages,
+time limit, and the constraint of packed kitchenware turned generic
+meal suggestions into a practical, tailored recipe.
+
+MESSAGE 3
+Tool used: ChatGPT
+
+Original prompt: explain pensions
+
+Result: ChatGPT provided a long, technical, adult-oriented financial
+overview covering pension types, contribution math, and complex
+terms like "annuity".
+
+Improved prompt: My 9-year old child just asked me why their grandmother
+doesn't work anymore. Explain what a pension is in simple, warm,
+ age-appropriate language (under 100 words) using an everyday
+ analogy so a 9-year-old can easily understand.
+
+Result: An easy-to-understand analogy comparing a pension to planting
+a tree, explaining how regular savings and investments grow
+over time to provide income during retirement.
+
+What made the difference: Defining the target audience (a 9-year-old),
+the personal context (grandmother's retirement), and constraints
+on tone and length turned a dense financial lecture into
+a simple, relatable story.
