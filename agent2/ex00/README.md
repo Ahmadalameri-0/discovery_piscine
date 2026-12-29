@@ -1,0 +1,100 @@
+# Exercise 00 — Same Job, Different Voices
+
+## Persona Combination Tests
+
+### Test A — HR Style Only
+
+Job Title: Junior Web Developer
+
+Department/Team: Product Team (4 people)
+
+Employment Type: Full-time
+
+Work Arrangement: Remote possible
+
+Experience Level: Junior
+
+Job Summary: The Junior Web Developer will join a 4-person Product Team to build and maintain web pages and interfaces.
+
+Responsibilities:
+- Develop web pages using HTML, CSS and JavaScript
+- Maintain and update existing web interfaces
+- Test and fix front-end bugs
+- Collaborate with Product Team members on new features
+
+Required Skills:
+- HTML
+- CSS
+- JavaScript (basic)
+
+Preferred Skills:
+- React
+- Figma
+
+Application Instructions: Submit your CV through this posting. Links to a portfolio or GitHub profile are optional.
+
+Keywords: Junior Web Developer, Front-End Developer, HTML, CSS, JavaScript, React, Figma, Web Development, Remote, Full-time
+
+---
+
+### Test B — Journalist Style Only
+
+**Junior Web Developer**
+Product team · Full-time · Remote possible
+
+We're looking for a junior web developer to join our four-person product team at [Company name]. On a team this size, your work is visible and your questions get heard. It's a good place to turn solid fundamentals into real experience building for the web.
+
+**What you'll do**
+- Build and maintain web pages and interface components with HTML, CSS and JavaScript
+- Turn designs into responsive layouts that work across browsers and screen sizes
+- Find and fix bugs, and test your changes before they ship
+- Work with the rest of the team to plan, review and improve features
+
+**What you need**
+- A working knowledge of HTML and CSS
+- Basic JavaScript: you can handle events, update the page and follow your way through someone else's code
+- Curiosity, and the willingness to ask when you're stuck
+- An openness to feedback on your code
+
+**Nice to have**
+- React
+- Figma
+
+You don't need either one to apply.
+
+**The details**
+- Contract: Full-time
+- Location: [Office location], with remote work possible
+- Salary: [Salary range]
+
+**How to apply**
+Send your CV and a link to something you've built to [email address] by [closing date]. A personal site, a class project or a GitHub repository all count. Add a few lines about what you made and what you'd do differently now.
+
+---
+
+### Test C — Both Combined
+
+ROLE
+Junior Web Developer
+
+TEAM & CONTRACT
+Product team of 4
+Full-time, remote possible
+
+WHAT YOU WILL DO
+In a team of four, your work doesn't vanish into a large engineering org. You will build and fix the parts of the product people see and click, and learn why they break.
+- Build and update web pages and interface components with HTML, CSS and JavaScript
+- Turn designs and feature requests into working screens
+- Track down layout and front-end bugs, fix them and check that the fix holds
+- Test your work across screen sizes and browsers
+- Work with teammates to clarify what a feature should do before and while you build it
+- Ask questions when a task is unclear, and explain what you tried when you're stuck
+
+REQUIRED SKILLS
+- HTML: you can structure a page clearly and meaningfully
+- CSS: you can build a layout that holds up on different screen sizes
+- Basic JavaScript: you can handle user actions, update page content and read your own errors
+
+NICE TO HAVE
+- React: familiarity with components and state
+- Figma: you can read a design file and pull out spacing, type and colors
