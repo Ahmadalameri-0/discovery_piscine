@@ -1,14 +1,14 @@
 <div align="center">
 
-# AI Systems Hub
-### Applied AI & Machine Learning Engineering Track
+# Artificial Intelligence & Automation
+### Applied AI, Automation & Machine Learning Track
 
 A structured collection of **31 hands-on modules and engineering projects** documenting a progressive journey from deterministic prompt engineering and core Python systems to autonomous AI agents, classical AI algorithms, and advanced machine learning architectures.
 
 <br />
 
-<picture><img src="https://img.shields.io/badge/Modules-13%20%2F%2031-238636?style=for-the-badge&labelColor=0d1117" alt="Modules Completed" /></picture>
-<picture><img src="https://img.shields.io/badge/Focus-Applied%20AI%20%26%20Systems-1f6feb?style=for-the-badge&labelColor=0d1117" alt="Focus" /></picture>
+<picture><img src="https://img.shields.io/badge/Modules-22%20%2F%2031-238636?style=for-the-badge&labelColor=0d1117" alt="Modules Completed" /></picture>
+<picture><img src="https://img.shields.io/badge/Focus-AI%20%26%20Automation-1f6feb?style=for-the-badge&labelColor=0d1117" alt="Focus" /></picture>
 <picture><img src="https://img.shields.io/badge/Language-Python%203-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" alt="Python 3" /></picture>
 
 </div>
@@ -21,8 +21,8 @@ A structured collection of **31 hands-on modules and engineering projects** docu
 |---|---|---:| :---: |
 | **1. AI Fundamentals** | Prompt Engineering, Verification & Guardrails | `3 / 3` | <picture><img src="https://img.shields.io/badge/100%25-238636?style=flat-square" alt="100%" /></picture> |
 | **2. Python Engineering** | Core Systems, Control Flow, Functions & Data Structures | `10 / 10` | <picture><img src="https://img.shields.io/badge/100%25-238636?style=flat-square" alt="100%" /></picture> |
-| **3. Agentic AI Systems** | Tool Use, Rule Enforcement & Multi-Step Agents | `0 / 5` | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
-| **4. Classic AI & ML** | Expert Systems, Game Theory & Genetic Algorithms | `0 / 4` | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
+| **3. Agentic AI Systems** | Tool Use, Rule Enforcement & Multi-Step Agents | `5 / 5` | <picture><img src="https://img.shields.io/badge/100%25-238636?style=flat-square" alt="100%" /></picture> |
+| **4. Classic AI & ML** | Expert Systems, Game Theory & Genetic Algorithms | `4 / 4` | <picture><img src="https://img.shields.io/badge/100%25-238636?style=flat-square" alt="100%" /></picture> |
 | **5. Pro Machine Learning** | Beginner, Medium & Advanced ML Architectures | `0 / 9` | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
 
 ---
@@ -81,13 +81,13 @@ All **10 Python modules** are consolidated in this repository, building clean, e
 
 Architecting LLM-powered agents capable of structured reasoning, rule enforcement, memory management, and multi-step execution.
 
-| # | Project | Status |
-| :---: |---| :---: |
-| `0x0` | Agentic 0x0 — Hello World | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
-| `1x0` | Agentic 1x0 — Follow the Rules | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
-| `2x0` | Agentic 2x0 — Two Minds, One Voice | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
-| `3x0` | Agentic 3x0 — Feed the Machine | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
-| `4x0` | Agentic 4x0 — Make It Yours | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
+| # | Project | Path | Status |
+| :---: |---|---| :---: |
+| `0x0` | **[Agentic 0x0 — Hello World](./agent0/)** | `agent0/` | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
+| `1x0` | **[Agentic 1x0 — Follow the Rules](./agent1/)** | `agent1/` | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
+| `2x0` | **[Agentic 2x0 — Two Minds, One Voice](./agent2/)** | `agent2/` | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
+| `3x0` | **[Agentic 3x0 — Feed the Machine](./agent3/)** | `agent3/` | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
+| `4x0` | **[Agentic 4x0 — Make It Yours](./agent4/)** | `agent4/` | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
 
 ---
 
@@ -97,10 +97,10 @@ Implementing foundational symbolic AI, search, optimization, and decision-making
 
 | # | Project | Status |
 | :---: |---| :---: |
-| `00` | Classic AI & ML 00 — Expert System | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
-| `01` | Classic AI & ML 01 — Game Theory | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
-| `02` | Classic AI & ML 02 — Intelligent Agents | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
-| `03` | Classic AI & ML 03 — Genetic Algorithms | <picture><img src="https://img.shields.io/badge/Upcoming-30363d?style=flat-square" alt="Upcoming" /></picture> |
+| `00` | Classic AI & ML 00 — Expert System | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
+| `01` | Classic AI & ML 01 — Game Theory | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
+| `02` | Classic AI & ML 02 — Intelligent Agents | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
+| `03` | Classic AI & ML 03 — Genetic Algorithms | <picture><img src="https://img.shields.io/badge/Completed-238636?style=flat-square" alt="Completed" /></picture> |
 
 ---
 
